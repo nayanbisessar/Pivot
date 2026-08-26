@@ -1,0 +1,38 @@
+{
+  "node": {
+    "00cd97773b868bcfb79ef3d463e0b27c536c746742": {
+      "workers": {
+        "app/page": {
+          "moduleId": "[project]/.next-internal/server/app/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "getTasks",
+      "filename": "app/actions.ts"
+    },
+    "40003b648c94fa98f3e760285cb7c4235debccdc67": {
+      "workers": {
+        "app/page": {
+          "moduleId": "[project]/.next-internal/server/app/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "createTask",
+      "filename": "app/actions.ts"
+    },
+    "40d85c3120a5436c6c0ff84bea6af3d974a12b14f8": {
+      "workers": {
+        "app/page": {
+          "moduleId": "[project]/.next-internal/server/app/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "deleteTask",
+      "filename": "app/actions.ts"
+    }
+  },
+  "edge": {}
+}
